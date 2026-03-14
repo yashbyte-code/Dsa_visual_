@@ -1,7 +1,3 @@
-/* =============================================
-   ALGOLAB — theory.js
-   Theory cards: Big O, concepts, complexity
-   ============================================= */
 
 const THEORY_DATA = [
   {
